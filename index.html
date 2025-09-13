@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Página de ejemplo - Materialize</title>
+
+  <!-- Materialize CSS (CDN) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+
+  <!-- Iconos (Material Icons) -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <style>
+    /* Pequeños ajustes visuales */
+    .hero {
+      padding: 60px 20px;
+    }
+    .card .card-image img {
+      height: 160px;
+      object-fit: cover;
+    }
+    footer.page-footer {
+      padding-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="blue darken-2">
+    <div class="nav-wrapper container">
+      <a href="#" class="brand-logo">MiSitio</a>
+      <a href="#" data-target="mobile-nav" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+      <ul id="nav-mobile" class="right hide-on-med-and-down">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Sidenav (para móviles) -->
+  <ul class="sidenav" id="mobile-nav">
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+
+  <!-- HERO -->
+  <div id="inicio" class="hero blue lighten-5">
+    <div class="container">
+      <div class="row">
+        <div class="col s12 m8">
+          <h3 class="blue-text text-darken-3">Bienvenido a mi página de ejemplo</h3>
+          <p class="flow-text">Esta es una plantilla simple creada con Materialize CSS para que la uses como punto de partida. Es responsiva y fácil de personalizar.</p>
+          <a class="btn waves-effect waves-light blue darken-2" href="#servicios">Ver servicios</a>
+        </div>
+        <div class="col s12 m4">
+          <div class="card">
+            <div class="card-content">
+              <span class="card-title">Contacto rápido</span>
+              <p>Teléfono: +56 9 1234 5678<br>Email: ejemplo@correo.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARDS / SERVICIOS -->
+  <div id="servicios" class="container section">
+    <h5 class="blue-text text-darken-3">Nuestros servicios</h5>
+    <div class="row">
+      <div class="col s12 m4">
+        <div class="card">
+          <div class="card-image">
+            <img src="https://picsum.photos/seed/1/800/400" alt="Servicio 1">
+            <span class="card-title">Diseño</span>
+          </div>
+          <div class="card-content">
+            <p>Diseños a medida para tu proyecto web o aplicación.</p>
+          </div>
+          <div class="card-action">
+            <a href="#contacto">Solicitar</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col s12 m4">
+        <div class="card">
+          <div class="card-image">
+            <img src="https://picsum.photos/seed/2/800/400" alt="Servicio 2">
+            <span class="card-title">Desarrollo</span>
+          </div>
+          <div class="card-content">
+            <p>Desarrollo front-end y back-end con buenas prácticas y rendimiento.</p>
+          </div>
+          <div class="card-action">
+            <a href="#contacto">Saber más</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col s12 m4">
+        <div class="card">
+          <div class="card-image">
+            <img src="https://picsum.photos/seed/3/800/400" alt="Servicio 3">
+            <span class="card-title">Soporte</span>
+          </div>
+          <div class="card-content">
+            <p>Soporte técnico y mantenimiento continuo para tu infraestructura.</p>
+          </div>
+          <div class="card-action">
+            <a href="#contacto">Contactar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACTO -->
+  <div id="contacto" class="container section">
+    <h5 class="blue-text text-darken-3">Contacto</h5>
+    <div class="row">
+      <form class="col s12 m8">
+        <div class="row">
+          <div class="input-field col s12 m6">
+            <input id="nombre" type="text" class="validate">
+            <label for="nombre">Nombre</label>
+          </div>
+          <div class="input-field col s12 m6">
+            <input id="email" type="email" class="validate">
+            <label for="email">Correo</label>
+          </div>
+        </div>
+        <div class="row">
+          <div class="input-field col s12">
+            <textarea id="mensaje" class="materialize-textarea"></textarea>
+            <label for="mensaje">Mensaje</label>
+          </div>
+        </div>
+        <button class="btn waves-effect waves-light" type="submit">Enviar
+          <i class="material-icons right">send</i>
+        </button>
+      </form>
+      <div class="col s12 m4">
+        <h6>Ubicación</h6>
+        <p>Calle Falsa 123<br>Santiago, Chile</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="page-footer blue darken-2">
+    <div class="container">
+      <div class="row">
+        <div class="col s12">
+          <h6 class="white-text">MiSitio</h6>
+          <p class="grey-text text-lighten-4">Hecho con Materialize - plantilla de ejemplo.</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-copyright">
+      <div class="container">
+        © <span id="year"></span> MiSitio
+      </div>
+    </div>
+  </footer>
+
+  <!-- Materialize JS (CDN) y dependencias -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script>
+    // Inicializaciones
+    document.addEventListener('DOMContentLoaded', function() {
+      // Sidenav
+      var elems = document.querySelectorAll('.sidenav');
+      M.Sidenav.init(elems);
+
+      // Actualizar año en footer
+      document.getElementById('year').textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
